@@ -1,3 +1,4 @@
+Can someone help on this .zip mod and make it into a .jar mod? (fabric 26.3) made by claude
 # Pay Popup (Fabric, client-side)
 
 When someone `/pay`s you on DonutSMP, a popup appears in the top-right:
