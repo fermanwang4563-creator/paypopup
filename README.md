@@ -1,4 +1,3 @@
-# paypopup mod
 # Pay Popup (Fabric, client-side)
 
 When someone `/pay`s you on DonutSMP, a popup appears in the top-right:

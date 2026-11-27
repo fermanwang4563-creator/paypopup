@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "paypopup",
+	"version": "${version}",
+	"name": "Pay Popup",
+	"description": "Shows an \"oh boy a payment!\" popup with the payer's name and amount when someone /pays you on DonutSMP. Client-side only.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.example.paypopup.PayPopupClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": ">=26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
